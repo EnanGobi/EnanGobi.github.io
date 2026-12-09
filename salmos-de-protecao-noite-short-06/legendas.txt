@@ -1,0 +1,2 @@
+legendas: 22 de 24 conferidas, diferença mediana -0.08 s, 90% até 0.13 s, deriva do início ao fim -0.00 s -> OK
+   piores: 0:54.8 (-0.25 s), 0:14.9 (-0.20 s), 0:06.1 (-0.13 s), 0:43.6 (-0.13 s), 0:28.2 (-0.12 s)
